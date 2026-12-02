@@ -1,0 +1,11 @@
+<!-- This is a placeholder for the PWA icon. In a real project, you would replace this with actual PNG files -->
+<!-- For now, you can create simple 192x192 and 512x512 PNG icons with your app logo -->
+
+<!-- To create icons:
+1. Create a 512x512 PNG image with your app logo
+2. Save it as 'pwa-512x512.png' in the public folder
+3. Create a 192x192 version and save as 'pwa-192x192.png'
+4. You can use tools like https://realfavicongenerator.net/ to generate all required icons
+-->
+
+<!-- For development, you can use the vite.svg as a temporary icon -->
